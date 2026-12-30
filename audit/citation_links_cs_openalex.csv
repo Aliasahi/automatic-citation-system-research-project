@@ -1,0 +1,6 @@
+query_id,candidate_id,relevance,label_source,query_openalex_id,candidate_openalex_id
+https://arxiv.org/abs/2605.21177v1,https://arxiv.org/abs/2605.21147v1,1,OpenAlex_reference,https://openalex.org/W7161980380,https://openalex.org/W7123454090
+https://arxiv.org/abs/2605.20558v1,https://arxiv.org/abs/2605.20043v1,1,OpenAlex_reference,https://openalex.org/W7161955911,https://openalex.org/W7161850412
+https://arxiv.org/abs/2605.19674v1,https://arxiv.org/abs/2605.19662v1,1,OpenAlex_reference,https://openalex.org/W7161839307,https://openalex.org/W7161836272
+https://arxiv.org/abs/2605.19662v1,https://arxiv.org/abs/2605.19674v1,1,OpenAlex_reference,https://openalex.org/W7161836272,https://openalex.org/W7161839307
+https://arxiv.org/abs/2605.19220v1,https://arxiv.org/abs/2605.19228v1,1,OpenAlex_reference,https://openalex.org/W7161754815,https://openalex.org/W7161768117
