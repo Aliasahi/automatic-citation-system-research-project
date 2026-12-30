@@ -1,0 +1,11 @@
+Consistency verification
+=======================
+
+Metrics were recomputed from the saved self-excluded per-pair audit CSVs and matched the manuscript tables.
+
+ACL MiniLM: N=500, P@5=0.7732, R@5=0.0202, MRR=0.8884, threshold=0.255979, TP=44574, FP=37245, TN=51440, FN=16590, held-out F1=0.6235.
+ACL SPECTER: N=500, P@5=0.6876, R@5=0.0209, MRR=0.8251, threshold=0.761117, TP=48929, FP=55028, TN=33657, FN=12235, held-out F1=0.5926.
+CS MiniLM: N=497, P@5=0.7553, R@5=0.0259, MRR=0.8702, threshold=0.1308023781, TP=29411, FP=22778, TN=16986, FN=5675, held-out F1=0.6740.
+CS SPECTER: N=497, P@5=0.6841, R@5=0.0199, MRR=0.8259, threshold=0.71498954296, TP=31009, FP=28414, TN=11350, FN=4077, held-out F1=0.6562.
+
+These checks verify ranking, threshold, confusion-matrix, and MRR consistency within the supplied audit files. They do not establish expert-validated or independently verified citation relevance.
