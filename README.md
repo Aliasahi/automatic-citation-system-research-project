@@ -1,33 +1,40 @@
-# Automatic Citation System Research Project
+# Automatic Citation System Research Audit
 
-This repository contains the reproducibility and audit package for the study “Toward Resource-Aware Citation Recommendation: Retrieval Effectiveness, Threshold Sensitivity, and Computational Efficiency of MiniLM and SPECTER.”
+This public repository contains the corpus manifests, context extracts, per-pair audit files, consistency checks, reproduction scripts, and snapshot metadata for the manuscript “Toward Resource-Aware Citation Recommendation: Retrieval Effectiveness, Threshold Sensitivity, and Computational Efficiency of MiniLM and SPECTER.”
 
-## Contents
+## Repository and release
 
-- `audit/` — saved per-pair rankings, held-out splits, confusion-matrix inputs, OpenAlex coverage, and consistency checks
-- `corpus/` — corpus, ground-truth, context, and download-manifest CSVs
-- `scripts/` — context extraction, preparation, and body-context evaluation scripts
-- `reproducibility_manifest.csv` — SHA-256 file manifest
-- `reproducibility_metadata.json` — machine-readable sample and protocol metadata
+- Repository: https://github.com/Aliasahi/automatic-citation-system-research-project
+- Audit release: https://github.com/Aliasahi/automatic-citation-system-research-project/releases/tag/v1.0.0
 
-## Relevance status
+The repository contains the corpus/context CSVs and smaller audit files. The public release contains the two large ACL per-pair audit CSVs.
 
-The primary ranking labels are a keyword-overlap heuristic. They do not establish expert-validated or verified citation suitability. Recorded ACL cited-paper IDs and sparse CS OpenAlex references are audit or provenance data, not validated relevance ground truth.
+## Relevance boundary
 
-## Data scope
+The primary labels are a keyword-overlap heuristic. They do not establish expert-validated or verified citation suitability. Recorded ACL cited-paper IDs and sparse CS OpenAlex references are audit or provenance data only.
 
-The package preserves 1,000 ACL candidate records, 500 ACL source contexts, 500 arXiv candidate records, and 497 valid CS contexts. Formal historical snapshot identifiers and original download dates are not inferred.
+## Reproducibility boundary
 
-## Release assets
+The repository pins the available corpus/context files by URL and SHA-256 metadata in `snapshot_metadata.json`. It does not infer or claim formal ACL corpus snapshot identities or original historical PDF download dates that were not preserved.
 
-Large ACL per-pair audit CSVs are provided in the public release:
+## Available files
 
-- https://github.com/Aliasahi/automatic-citation-system-research-project/releases/tag/v1.0.0
+- `corpus/` — candidate, context, ground-truth, and download-manifest CSVs
+- `audit/` — per-pair rankings, labels, scores, splits, consistency checks, and coverage audits
+- `scripts/` — body-context extraction, preparation, and evaluation scripts
+- `snapshot_metadata.json` — machine-readable sample and provenance metadata
+- `reproducibility_manifest.csv` — SHA-256 manifest
 
-Repository commit associated with the initial package: `99adcf31e469970ae93321b271783befd411eb61`.
+## Protocol summary
 
-## Corpus snapshot metadata
-
-The reproducible snapshot manifest is available at [`snapshot_metadata.json`](snapshot_metadata.json). It records the candidate/context file SHA-256 hashes, the 1,000 ACL and 500 arXiv candidate sets, the 997 valid contexts, the 998 existing PDF files, the 31 December 2026 metadata recheck date, and the public repository/release links.
-
-Formal ACL collection snapshot IDs and original historical PDF download dates were not preserved and are not inferred.
+- 1,000 ACL candidate papers
+- 500 ACL source contexts
+- 500 arXiv candidate papers
+- 497 valid CS contexts
+- Candidate text: title plus abstract
+- Relevance heuristic: at least three shared content words
+- Ranking cutoff: K=5
+- Source-paper exclusion: applied before ranking
+- Threshold calibration: first 70% of valid queries
+- Held-out reporting: remaining 30%
+- Bootstrap seed: 42
