@@ -1,0 +1,27 @@
+{
+  "acl_candidate_count": 1000,
+  "acl_source_query_count": 500,
+  "acl_context_count": 500,
+  "cs_candidate_count": 500,
+  "cs_source_query_count": 500,
+  "cs_valid_context_count": 497,
+  "cs_excluded_unrecoverable_contexts": 3,
+  "acl_contexts_without_detectable_citation_marker": 15,
+  "cs_contexts_without_detectable_citation_marker": 20,
+  "ranking": {
+    "candidate_text": "title + abstract",
+    "metric": "cosine similarity",
+    "k": 5,
+    "three_shared_content_words": true,
+    "seed": 42,
+    "calibration_fraction": 0.7,
+    "held_out_fraction": 0.3
+  },
+  "missing_metadata": {
+    "acl_formal_corpus_release_version": true,
+    "cs_arxiv_snapshot_id": true,
+    "historical_download_dates": true,
+    "public_supplementary_repository_url": true
+  },
+  "missing_metadata_note": "Not preserved in the supplied archive; must be completed from the original project records or public repository before submission."
+}
