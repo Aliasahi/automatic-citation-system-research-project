@@ -17,3 +17,11 @@ The primary ranking labels are a keyword-overlap heuristic. They do not establis
 ## Data scope
 
 The package preserves 1,000 ACL candidate records, 500 ACL source contexts, 500 arXiv candidate records, and 497 valid CS contexts. Formal historical snapshot identifiers and original download dates are not inferred.
+
+## Release assets
+
+Large ACL per-pair audit CSVs are provided in the public release:
+
+- https://github.com/Aliasahi/automatic-citation-system-research-project/releases/tag/v1.0.0
+
+Repository commit associated with the initial package: `99adcf31e469970ae93321b271783befd411eb61`.
