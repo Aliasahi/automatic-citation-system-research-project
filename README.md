@@ -25,3 +25,9 @@ Large ACL per-pair audit CSVs are provided in the public release:
 - https://github.com/Aliasahi/automatic-citation-system-research-project/releases/tag/v1.0.0
 
 Repository commit associated with the initial package: `99adcf31e469970ae93321b271783befd411eb61`.
+
+## Corpus snapshot metadata
+
+The reproducible snapshot manifest is available at [`snapshot_metadata.json`](snapshot_metadata.json). It records the candidate/context file SHA-256 hashes, the 1,000 ACL and 500 arXiv candidate sets, the 997 valid contexts, the 998 existing PDF files, the 31 December 2026 metadata recheck date, and the public repository/release links.
+
+Formal ACL collection snapshot IDs and original historical PDF download dates were not preserved and are not inferred.
