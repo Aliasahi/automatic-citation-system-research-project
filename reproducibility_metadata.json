@@ -24,7 +24,7 @@
     "acl_identity": "1,000 2026 ACL Anthology URLs; original selection rule and formal upstream snapshot identifier not preserved",
     "arxiv_candidate_list_sha256": "7e7014784c9f8475adcb3043bdcf38b28379bca2cac74c8ecbd1ae504913eac9",
     "arxiv_identity": "500 versioned arXiv URLs; archived API query is cat:cs.CL OR cat:cs.AI, sorted by submission date descending",
-    "body_context_table_sha256": "3767c84ce6369c2bb008afddec2acf20500f0d62c6d2789e8711b52154a1a47c"
+    "body_context_table_sha256": "e0cb41bfc55a6cc946d32f5a4750d8507977b1ca0f8797db17b251a0ea854b49"
   },
   "citation_marker_audit": {
     "tool": "GROBID 0.9.1",
