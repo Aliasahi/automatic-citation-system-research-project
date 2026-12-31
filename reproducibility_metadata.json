@@ -2,6 +2,8 @@
   "acl_candidate_count": 1000,
   "acl_source_query_count": 500,
   "acl_context_count": 500,
+  "acl_unique_url_context_query_count": 232,
+  "acl_duplicate_url_context_rows_excluded": 268,
   "cs_candidate_count": 500,
   "cs_source_query_count": 500,
   "cs_valid_context_count": 497,
@@ -17,11 +19,34 @@
     "calibration_fraction": 0.7,
     "held_out_fraction": 0.3
   },
+  "corpus_identity": {
+    "acl_candidate_list_sha256": "67605483ddd4bb06fb4421ef0f3d4e5a59d827f5b98cf9ca7c1fa70133587b28",
+    "acl_identity": "1,000 2026 ACL Anthology URLs; original selection rule and formal upstream snapshot identifier not preserved",
+    "arxiv_candidate_list_sha256": "7e7014784c9f8475adcb3043bdcf38b28379bca2cac74c8ecbd1ae504913eac9",
+    "arxiv_identity": "500 versioned arXiv URLs; archived API query is cat:cs.CL OR cat:cs.AI, sorted by submission date descending",
+    "body_context_table_sha256": "3767c84ce6369c2bb008afddec2acf20500f0d62c6d2789e8711b52154a1a47c"
+  },
+  "citation_marker_audit": {
+    "tool": "GROBID 0.9.1",
+    "consolidate_header": 0,
+    "consolidate_citations": 0,
+    "documents_parsed": 997,
+    "acl_recorded_non_source_pairs": 1832,
+    "acl_recorded_pairs_verified_in_context": 0,
+    "additional_acl_candidate_pool_links": 1,
+    "cs_candidate_pool_links": 0,
+    "note": "Sparse provenance audit only; not used as the primary relevance labels."
+  },
   "missing_metadata": {
     "acl_formal_corpus_release_version": true,
-    "cs_arxiv_snapshot_id": true,
-    "historical_download_dates": true,
-    "public_supplementary_repository_url": true
+    "acl_original_selection_rule": true,
+    "cs_formal_arxiv_snapshot_id": true,
+    "original_api_capture_date": true,
+    "historical_pdf_download_dates": true
   },
-  "missing_metadata_note": "Not preserved in the supplied archive; must be completed from the original project records or public repository before submission."
+  "available_reproducibility_resources": {
+    "repository": "https://github.com/Aliasahi/automatic-citation-system-research-project",
+    "release": "https://github.com/Aliasahi/automatic-citation-system-research-project/releases/tag/v1.1.0",
+    "note": "The included URLs and checksums pin the archived sample; the missing upstream snapshot and historical download dates cannot be inferred."
+  }
 }
