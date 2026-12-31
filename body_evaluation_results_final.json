@@ -1,0 +1,209 @@
+{
+  "bootstrap": {
+    "method": "query-level bootstrap with replacement",
+    "replicates": 5000,
+    "seed": 42
+  },
+  "results": [
+    {
+      "corpus": "ACL",
+      "model": "MINILM",
+      "queries": 232,
+      "calibration_queries": 162,
+      "test_queries": 70,
+      "query_candidate_pairs": 231768,
+      "candidates_per_query": 999,
+      "precision": 0.7724137931034483,
+      "recall": 0.01975612881680291,
+      "mrr": 0.8842530726958409,
+      "avg_top5_cosine": 0.5356660204971659,
+      "f1": 0.6328454154541111,
+      "threshold": 0.2555046081542969,
+      "tp": 21855,
+      "fp": 17494,
+      "tn": 22716,
+      "fn": 7865,
+      "p_ci": [
+        0.7344827586206897,
+        0.8094827586206897
+      ],
+      "r_ci": [
+        0.01652714078270548,
+        0.023379946749555184
+      ],
+      "mrr_ci": [
+        0.8504050349971195,
+        0.91795317057326
+      ],
+      "f1_ci": [
+        0.5814705717316538,
+        0.6785686991183106
+      ],
+      "score_min": -0.1609938442707061,
+      "score_max": 0.8013812303543091,
+      "audit_path": "audit_body_scores_acl_minilm_unique.csv"
+    },
+    {
+      "corpus": "ACL",
+      "model": "SPECTER",
+      "queries": 232,
+      "calibration_queries": 162,
+      "test_queries": 70,
+      "query_candidate_pairs": 231768,
+      "candidates_per_query": 999,
+      "precision": 0.7051724137931036,
+      "recall": 0.020299562792258655,
+      "mrr": 0.83587143922983,
+      "avg_top5_cosine": 0.8856205923290088,
+      "f1": 0.6083571950962527,
+      "threshold": 0.7598567605018616,
+      "tp": 24539,
+      "fp": 26414,
+      "tn": 13796,
+      "fn": 5181,
+      "p_ci": [
+        0.663793103448276,
+        0.7448275862068966
+      ],
+      "r_ci": [
+        0.01424663508223382,
+        0.030174720150153236
+      ],
+      "mrr_ci": [
+        0.7975729959266314,
+        0.8735043279689344
+      ],
+      "f1_ci": [
+        0.555075419433362,
+        0.6554794945015529
+      ],
+      "score_min": 0.5057893991470337,
+      "score_max": 0.9428860545158386,
+      "audit_path": "audit_body_scores_acl_specter_unique.csv"
+    },
+    {
+      "corpus": "CS",
+      "model": "MINILM",
+      "queries": 497,
+      "calibration_queries": 347,
+      "test_queries": 150,
+      "query_candidate_pairs": 248003,
+      "candidates_per_query": 499,
+      "precision": 0.7553319919517103,
+      "recall": 0.025906023481302495,
+      "mrr": 0.8701649776089116,
+      "avg_top5_cosine": 0.4462940720905001,
+      "f1": 0.6736854203781392,
+      "threshold": 0.1319921314716339,
+      "tp": 29307,
+      "fp": 22612,
+      "tn": 17152,
+      "fn": 5779,
+      "p_ci": [
+        0.7287726358148893,
+        0.7806841046277666
+      ],
+      "r_ci": [
+        0.022347312337731576,
+        0.030834960060390184
+      ],
+      "mrr_ci": [
+        0.845151163946654,
+        0.8939251469216298
+      ],
+      "f1_ci": [
+        0.6435232696852964,
+        0.7011000123720146
+      ],
+      "score_min": -0.2270143628120422,
+      "score_max": 0.7609317898750305,
+      "audit_path": "audit_body_scores_cs_minilm_arxiv_self_excluded.csv"
+    },
+    {
+      "corpus": "CS",
+      "model": "SPECTER",
+      "queries": 497,
+      "calibration_queries": 347,
+      "test_queries": 150,
+      "query_candidate_pairs": 248003,
+      "candidates_per_query": 499,
+      "precision": 0.6841046277665996,
+      "recall": 0.019851049141574137,
+      "mrr": 0.8258728742660153,
+      "avg_top5_cosine": 0.8610499635308803,
+      "f1": 0.6562149819227435,
+      "threshold": 0.7147091627120972,
+      "tp": 31037,
+      "fp": 28471,
+      "tn": 11293,
+      "fn": 4049,
+      "p_ci": [
+        0.6551307847082496,
+        0.7118712273641851
+      ],
+      "r_ci": [
+        0.018035862810147067,
+        0.022012850125853262
+      ],
+      "mrr_ci": [
+        0.7990871910424514,
+        0.8514053128824763
+      ],
+      "f1_ci": [
+        0.6240730395751672,
+        0.6852457450233067
+      ],
+      "score_min": 0.4672046303749084,
+      "score_max": 0.9332415461540222,
+      "audit_path": "audit_body_scores_cs_specter_arxiv_self_excluded.csv"
+    }
+  ],
+  "paired_differences": {
+    "ACL": {
+      "precision": {
+        "difference_minilm_minus_specter": 0.06724137931034482,
+        "ci95": [
+          0.03879310344827586,
+          0.09655172413793103
+        ]
+      },
+      "recall": {
+        "difference_minilm_minus_specter": -0.0005434339754557466,
+        "ci95": [
+          -0.010604310035738146,
+          0.005652590139033758
+        ]
+      },
+      "mrr": {
+        "difference_minilm_minus_specter": 0.04838163346601086,
+        "ci95": [
+          0.010127177694291363,
+          0.0867697371979018
+        ]
+      }
+    },
+    "CS": {
+      "precision": {
+        "difference_minilm_minus_specter": 0.07122736418511068,
+        "ci95": [
+          0.05191146881287726,
+          0.09134808853118712
+        ]
+      },
+      "recall": {
+        "difference_minilm_minus_specter": 0.006054974339728357,
+        "ci95": [
+          0.002991649210758641,
+          0.01091896687208913
+        ]
+      },
+      "mrr": {
+        "difference_minilm_minus_specter": 0.044292103342896405,
+        "ci95": [
+          0.020375078188852976,
+          0.06974996403890465
+        ]
+      }
+    }
+  }
+}
