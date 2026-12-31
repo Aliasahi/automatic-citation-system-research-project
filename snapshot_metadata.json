@@ -3,26 +3,29 @@
   "metadata_recheck_date": "2026-12-31",
   "accessed_at": "2026-12-31T01:17:19+08:00",
   "repository": "https://github.com/Aliasahi/automatic-citation-system-research-project",
-  "release": "https://github.com/Aliasahi/automatic-citation-system-research-project/releases/tag/v1.0.0",
+  "release": "https://github.com/Aliasahi/automatic-citation-system-research-project/releases/tag/v1.1.0",
   "acl": {
     "candidate_count": 1000,
     "source_context_count": 500,
     "valid_body_context_count": 500,
+    "unique_url_context_query_count": 232,
+    "duplicate_url_context_rows_excluded": 268,
     "paper_urls_sha256": "67605483ddd4bb06fb4421ef0f3d4e5a59d827f5b98cf9ca7c1fa70133587b28",
     "ground_truth_sha256": "7cac7356e7545dfa53b0e66f9898f0b080f985069f7e9b4c1afe9f4509ecde31",
     "contexts_sha256": "3767c84ce6369c2bb008afddec2acf20500f0d62c6d2789e8711b52154a1a47c",
     "year_values": [
       2026
     ],
-    "snapshot_basis": "ACL Anthology paper URLs and metadata in papers_sample.csv; no formal upstream snapshot identifier or retrieval date was preserved."
+    "snapshot_basis": "The included 1,000 ACL Anthology URLs and SHA-256 checksum pin the candidate set. All records are from 2026. The original selection rule, formal upstream snapshot identifier, and retrieval date were not preserved."
   },
   "cs": {
     "candidate_count": 500,
     "valid_body_context_count": 497,
+    "candidate_versioned_url_count": 500,
     "source_csv_sha256": "7e7014784c9f8475adcb3043bdcf38b28379bca2cac74c8ecbd1ae504913eac9",
     "contexts_sha256": "3767c84ce6369c2bb008afddec2acf20500f0d62c6d2789e8711b52154a1a47c",
     "arxiv_version_suffixes": true,
-    "snapshot_basis": "The 500 candidate records are uniquely pinned by arXiv versioned URLs in arxiv_papers.csv; no formal collection snapshot identifier or original retrieval date was preserved."
+    "snapshot_basis": "The 500 candidate records are pinned by versioned arXiv URLs and the arxiv_papers.csv SHA-256 checksum. The archived fetch script specifies the category query and sort order, but no formal collection snapshot identifier, API response, or original retrieval date was preserved."
   },
   "download_provenance": {
     "original_historical_download_dates": "not preserved",
