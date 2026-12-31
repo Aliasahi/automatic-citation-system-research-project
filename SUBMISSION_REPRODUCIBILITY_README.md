@@ -31,7 +31,7 @@ These file identities make the included sample auditable and stable; they do not
 
 ## Independent citation-marker audit
 
-GROBID 0.9.1 parsed all 997 available source PDFs with `consolidateHeader=0` and `consolidateCitations=0`. A match required an in-context body marker linked to a bibliography entry and an exact normalized candidate title or arXiv identifier match. None of the 1,832 distinct non-source ACL recorded query–candidate pairs met this rule; one additional ACL candidate-pool citation link was found outside the recorded IDs; no CS candidate-pool links were verified. These sparse results are reported as a provenance audit only and do not replace the lexical labels or establish expert-judged suitability.
+GROBID 0.9.1 (commit `523bb8e97f357e93682dc4eaa6d22faa8b5b93de`; audit date 2026-12-31) parsed all 997 available source PDFs with `consolidateHeader=0` and `consolidateCitations=0`. A match required an in-context body marker linked to a bibliography entry and an exact normalized candidate title or arXiv identifier match. None of the 1,832 distinct non-source ACL recorded query–candidate pairs met this rule; one additional ACL candidate-pool citation link was found outside the recorded IDs; no CS candidate-pool links were verified. These sparse results are reported as a provenance audit only and do not replace the lexical labels or establish expert-judged suitability.
 
 ## Per-pair files
 
