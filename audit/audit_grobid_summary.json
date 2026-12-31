@@ -1,0 +1,71 @@
+{
+  "grobid_version": "0.9.1",
+  "grobid_commit": "523bb8e97f357e93682dc4eaa6d22faa8b5b93de",
+  "audit_date": "2026-12-31",
+  "link_verification_rule": "TEI body citation marker maps to biblStruct; candidate identity is resolved by exact arXiv identifier or exact normalized title; marker text must occur in the extracted query context.",
+  "contexts": {
+    "ACL": 500,
+    "CS": 497
+  },
+  "unique_source_papers_by_corpus": {
+    "ACL": 232,
+    "CS": 497
+  },
+  "duplicate_source_context_records_by_corpus": {
+    "ACL": 268,
+    "CS": 0
+  },
+  "tei_documents": {
+    "ACL": 500,
+    "CS": 497
+  },
+  "missing_or_unparseable_tei": 0,
+  "acl_recorded_pair_rows_in_ground_truth": 2495,
+  "acl_recorded_pairs": 2065,
+  "acl_source_paper_pairs_excluded": 232,
+  "acl_source_paper_pair_rows_excluded": 497,
+  "acl_source_id_crosswalk_mismatch_pairs": 1,
+  "acl_source_id_crosswalk_mismatch_rows": 3,
+  "acl_recorded_non_source_pairs": 1832,
+  "acl_recorded_pairs_with_verified_context_citation_links": 0,
+  "non_source_candidate_titles_found_in_bibliographies_by_corpus": {
+    "ACL": 15,
+    "CS": 0
+  },
+  "non_source_candidate_links_with_markers_in_context_by_corpus": {
+    "ACL": 1,
+    "CS": 0
+  },
+  "queries_with_verified_candidate_links_by_corpus": {
+    "ACL": 1,
+    "CS": 0
+  },
+  "verified_context_candidate_pairs_by_corpus": {
+    "ACL": 1
+  },
+  "verified_pairs_in_recorded_acl_ids": 0,
+  "verified_links_in_keyword_overlap_labels_by_corpus_model": {
+    "ACL_MINILM": 1,
+    "ACL_SPECTER": 1
+  },
+  "failed_query_indexes": [],
+  "extraction_status_by_corpus": {
+    "ACL_processed": 329,
+    "ACL_reprocessed_uniform": 171,
+    "CS_processed": 497
+  },
+  "consolidation_flags_by_corpus": [
+    {
+      "corpus": "ACL",
+      "consolidate_header": 0,
+      "consolidate_citations": 0,
+      "documents": 500
+    },
+    {
+      "corpus": "CS",
+      "consolidate_header": 0,
+      "consolidate_citations": 0,
+      "documents": 497
+    }
+  ]
+}
